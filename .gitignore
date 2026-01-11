@@ -1,0 +1,20 @@
+# Secrets
+.env
+
+# Logs
+*.log
+
+# Cache / temp
+/tmp
+/cache
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Vendor (si un jour tu utilises Composer)
+vendor/
